@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Tu Huerto en Agua - Guía Práctica de Hidroponía</title>
+    <link
+      rel="stylesheet"
+      href="style.css" />
+  </head>
+
+  <body>
+    <header id="header">
+      <!-- al hacer scroll se pondra transparente el header -->
+      <div class="logo">
+        <a
+          href="#intro"
+          title="Inicio">
+          <img
+            src="img/logo.png"
+            title="logo"
+            width="120" />
+        </a>
+        <h1>Tu Huerto en Agua</h1>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav">
+        <ul>
+          <li>
+            <a
+              href="#intro"
+              title="Inicio">
+              Inicio
+            </a>
+          </li>
+          <li>
+            <a
+              href="#portafolio"
+              title="Materiales">
+              Materiales
+            </a>
+          </li>
+          <li>
+            <a
+              href="#tarjeta"
+              title="Pasos">
+              Pasos
+            </a>
+          </li>
+          <li>
+            <a
+              href="#tienda"
+              title="Tienda">
+              Tienda
+            </a>
+          </li>
+          <li>
+            <a
+              href="#contacto"
+              title="Contacto">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Introducción -->
+      <section id="intro">
+        <!-- a travez del javascrip actualizare el diseño de la seccion introduccion -->
+        <div>
+          <h2>¡Cultiva con Propósito!</h2>
+          <h3>Ahorra Espacio y Agua</h3>
+          <p>
+            La hidroponía es el futuro de la jardinería urbana. Cultiva
+            vegetales frescos en casa sin necesidad de tierra, usando hasta un
+            **90% menos de agua**. Ideal para balcones, azoteas o cualquier
+            rincón pequeño. ¡Transforma tu espacio!
+          </p>
+        </div>
+
+        <div>
+          <h2>¿Cómo Garantizamos el Éxito?</h2>
+          <h3>Cosechas Más Rápidas y Sanas</h3>
+          <p>
+            A diferencia del suelo, nuestros kits garantizan que tus plantas
+            reciban una solución nutritiva 100% controlada (Nitrógeno, Fósforo,
+            Potasio, etc.). Esto acelera el crecimiento, minimiza plagas y
+            asegura que cada cosecha sea abundante y de alta calidad.
+            <br />
+          </p>
+          <a
+            href="#tienda"
+            title="Ir a la Tienda"
+            style="color: var(--colorh2); font-weight: bold">
+            ¡Explora nuestros kits y empieza hoy mismo!
+          </a>
+        </div>
+
+        <div>
+          <h2>Tu Huerto, Simplificado</h2>
+          <h3>Fácil para Principiantes</h3>
+          <p>
+            No necesitas experiencia. Nuestros kits son **sistemas completos**
+            que incluyen sustrato inerte, las soluciones nutritivas exactas y
+            guías paso a paso. Queremos que empieces a cosechar tu comida en
+            días.
+          </p>
+        </div>
+      </section>
+
+      <!-- Slider de materiales -->
+      <section id="portafolio">
+        <h2>A continuación te enseñaremos algunos materiales necesarios</h2>
+        <div class="slider">
+          <ul>
+            <li>
+              <img
+                src="carrusel/botella.png"
+                alt="Botella de plástico"
+                title="botella" />
+              <p>Botella de plástico</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/recipiente.png"
+                alt="Recipiente pequeño de yogurt"
+                title="recipiente" />
+              <p>Un pequeño recipiente (de yogurt en este caso)</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/gancho.jpg"
+                alt="Ganchos para ropa"
+                title="gancho" />
+              <p>Un par de ganchos para ropa</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/lapicero.jpg"
+                alt="Tubo pequeño o lapicero"
+                title="lapicero" />
+              <p>Un pequeño tubo (en este caso un lapicero)</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/cautin.jpg"
+                alt="Cautín o soldador"
+                title="cautín" />
+              <p>Cautín o soldador de cable</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/pega.jpg"
+                alt="Silicona líquida"
+                title="silicona" />
+              <p>Silicona</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/trapo.jpg"
+                alt="Trapo negro"
+                title="trapo" />
+              <p>Trapo negro</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/abono.jpg"
+                alt="Abono líquido para plantas"
+                title="abono líquido" />
+              <p>Abono líquido</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/arcilla.png"
+                alt="Arcilla expandida"
+                title="arcilla expandida" />
+              <p>Arcilla expandida</p>
+            </li>
+            <li>
+              <img
+                src="carrusel/brote.jpg"
+                alt="Brote de planta"
+                title="brote" />
+              <p>Brote</p>
+            </li>
+          </ul>
+        </div>
+        <div class="slider-buttons">
+          <button
+            id="anterior"
+            class="slider-button">
+            Anterior
+          </button>
+          <button
+            id="siguiente"
+            class="slider-button">
+            Siguiente
+          </button>
+        </div>
+      </section>
+
+      <section id="tarjeta">
+        <h2>Paso a paso: Cómo hacer tu cultivo hidropónico</h2>
+
+        <div class="card-container">
+          <div class="card">
+            <h3>PASO 1</h3>
+            <p>
+              Con ayuda del cautín o unas tijeras, perfora un orificio para
+              colocar el recipiente pequeño.
+            </p>
+            <img
+              src="img/paso1.png"
+              title="Paso 1"
+              data-full="img/paso1.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 2</h3>
+            <p>Pega los ganchos para evitar que el cultivo gire.</p>
+            <img
+              src="img/paso2.png"
+              title="Paso 2"
+              data-full="img/paso2.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 3</h3>
+            <p>
+              Inserta un tubo (como un lapicero sin mina) para oxigenar el agua.
+            </p>
+            <img
+              src="img/paso3.png"
+              title="Paso 3"
+              data-full="img/paso3.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 4</h3>
+            <p>
+              Haz pequeños agujeros de 3 a 4 mm en el recipiente pequeño para
+              permitir el paso del agua.
+            </p>
+            <img
+              src="img/paso4.png"
+              title="Paso 4"
+              data-full="img/paso4.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 5</h3>
+            <p>
+              Llena el recipiente con arcilla expandida e introduce el brote de
+              lechuga con raíces limpias.
+            </p>
+            <img
+              src="img/paso5.png"
+              title="Paso 5"
+              data-full="img/paso5.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 6</h3>
+            <p>Agrega agua y abono líquido a la botella grande.</p>
+            <img
+              src="img/paso6.png"
+              title="Paso 6"
+              data-full="img/paso6.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 7</h3>
+            <p>Cubre el cultivo con el trapo negro y colócalo al sol.</p>
+            <img
+              src="img/paso7.png"
+              title="Paso 7"
+              data-full="img/paso7.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 8</h3>
+            <p>Cambia el agua con abono cada 20 días.</p>
+            <img
+              src="img/paso8.png"
+              title="Paso 8"
+              data-full="img/paso8.png" />
+          </div>
+
+          <div class="card">
+            <h3>PASO 9</h3>
+            <p>
+              Después de 40 días, podrás cosechar y disfrutar tu cultivo
+              hidropónico casero.
+            </p>
+            <img
+              src="img/final.png"
+              title="Paso 9"
+              data-full="img/final.png" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Lightbox DEBE ESTAR FUERA -->
+      <div
+        id="lightbox"
+        class="lightbox">
+        <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Imagen ampliada" />
+      </div>
+
+      <!-- Tienda de productos -->
+      <section id="tienda">
+        <h2>Tienda de Productos Hidropónicos</h2>
+        <p>Encuentra todo lo que necesitas para tu cultivo hidropónico</p>
+
+        <div class="store-container">
+          <div class="producto">
+            <img
+              src="img/kithidro.png"
+              title="Kit de inicio hidropónico" />
+            <h3>Kit de Inicio</h3>
+            <p>Kit completo para comenzar tu cultivo hidropónico</p>
+            <p class="precio">$45.000</p>
+            <button
+              class="comprar"
+              data-id="1"
+              data-name="Kit de Inicio"
+              data-price="45000">
+              Agregar al carrito
+            </button>
+          </div>
+
+          <div class="producto">
+            <img
+              src="img/nutrientes.jpg"
+              title="Nutrientes hidropónicos" />
+            <h3>Nutrientes Premium</h3>
+            <p>Solución nutritiva balanceada para todo tipo de plantas</p>
+            <p class="precio">$25.000</p>
+            <button
+              class="comprar"
+              data-id="2"
+              data-name="Nutrientes Premium"
+              data-price="25000">
+              Agregar al carrito
+            </button>
+          </div>
+
+          <div class="producto">
+            <img
+              src="img/ph.png"
+              title="Medidor de pH" />
+            <h3>Medidor de pH</h3>
+            <p>Medidor digital de pH para control preciso del agua</p>
+            <p class="precio">$35.000</p>
+            <button
+              class="comprar"
+              data-id="3"
+              data-name="Medidor de pH"
+              data-price="35000">
+              Agregar al carrito
+            </button>
+          </div>
+
+          <div class="producto">
+            <img
+              src="img/semillas.png"
+              title="Semillas orgánicas" />
+            <h3>Semillas Orgánicas</h3>
+            <p>Pack de semillas de lechuga, tomate y albahaca</p>
+            <p class="precio">$15.000</p>
+            <button
+              class="comprar"
+              data-id="4"
+              data-name="Semillas Orgánicas"
+              data-price="15000">
+              Agregar al carrito
+            </button>
+          </div>
+        </div>
+
+        <!-- Modal del carrito -->
+        <div id="modal">
+          <div id="modalbox">
+            <div id="modalhead">
+              <h3>Carrito de Compras</h3>
+              <button id="close">x</button>
+            </div>
+            <div id="modalbody">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Total</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="items">
+                  <tr>
+                    <td
+                      colspan="5"
+                      id="empty">
+                      El carrito está vacío.
+                    </td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th colspan="3">Total General:</th>
+                    <th id="total">$0</th>
+                    <th></th>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <!-- Modal Factura -->
+            <div
+              id="factura"
+              class="modal">
+              <div class="modal-content">
+                <span
+                  id="closeFactura"
+                  class="close">
+                  &times;
+                </span>
+                <h2>📋 Factura de tu Compra</h2>
+                <table id="facturaTabla">
+                  <thead>
+                    <tr>
+                      <th>Producto</th>
+                      <th>Cantidad</th>
+                      <th>Precio Unitario</th>
+                      <th>Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Aquí se llenarán los productos -->
+                  </tbody>
+                </table>
+                <p id="facturaTotal">Total: $0</p>
+                <hr />
+                <h3>Datos de Pago</h3>
+                <p>
+                  Destinatario:
+                  <strong>Deyvid Godoy</strong>
+                </p>
+                <p>
+                  Nequi / Número de llave:
+                  <strong>3044212892</strong>
+                </p>
+                <p>
+                  recuerda adjuntar el comprobante de pago al en el formulario
+                </p>
+                <button onclick="window.open('https://clientes.nequi.com.co/recargas', '_blank')">Pagar</button>
+              </div>
+            </div>
+
+            <div id="modalfoot">
+              <button id="continue">Seguir Comprando</button>
+              <button id="checkout">Finalizar Compra</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botón para abrir el carrito -->
+        <button id="opencart">
+          🛒 Ver Carrito (
+          <span id="count">0</span>
+          )
+        </button>
+      </section>
+
+      <!-- Formulario de contacto -->
+      <!-- se aplica una validacion al campo de contacto -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>
+          <strong>
+            Completa el formulario para poder comunicarnos contigo y no te
+            olvides de compartir tu comprobante de pago !
+          </strong>
+        </p>
+
+        <form id="contact-form">
+          <label for="nombre">Nombre:</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Escribe tu nombre" />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Escribe tu correo" />
+
+          <label for="telefono">Teléfono:</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="Número de contacto" />
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            placeholder="Escribe tu mensaje"></textarea>
+          <br />
+
+          <a
+            href="https://drive.google.com/drive/folders/18MrLmlyTFv0Ug0mKL0oKDrjXOUGoxVWt?usp=drive_link">
+            <h3>¡Presiona para enviar el comprobante de pago!</h3>
+          </a>
+
+          <button
+            type="submit"
+            value="Enviar">
+            Enviar
+          </button>
+        </form>
+        <p
+          id="form-status"
+          aria-live="polite"
+          style="display: none; margin-top: 8px"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Tu Huerto en Agua - Todos los derechos reservados.</p>
+      <p>Correo: deyvid@example.com</p>
+    </footer>
+
+    <script
+      src="script.js"
+      defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  </body>
+</html>
